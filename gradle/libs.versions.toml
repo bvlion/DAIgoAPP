@@ -2,7 +2,7 @@
 agp = "9.4.1"
 kotlin = "2.4.10"
 
-androidxCoreKtx = "1.19.1"
+androidxCoreKtx = "1.20.0"
 androidxActivityCompose = "1.13.0"
 androidxLifecycleViewmodelKtx = "2.11.0"
 androidxDatastorePreferences = "1.1.7"
